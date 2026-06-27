@@ -1,0 +1,1 @@
+INSERT INTO nroInvoice_table (id, nroIncome, nroExpense) VALUES (1, 0, 0);

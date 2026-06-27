@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MySplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/blue_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_white</item>
+        <item name="postSplashScreenTheme">@style/Theme.AppJetPackCompose</item>
+    </style>
+
+    <style name="Theme.AppJetPackCompose" parent="android:Theme.Material.NoActionBar" >
+        <!-- Fondo principal -->
+        <item name="android:windowBackground">@color/blue_dark</item>
+        <!-- Color barra de estado -->
+        <item name="android:statusBarColor">@color/blue_dark</item>
+
+        <!-- Color barra navegación -->
+        <item name="android:navigationBarColor">@color/blue_dark</item>
+    </style>
+</resources>
